@@ -10,3 +10,7 @@
 6. Som en nybörjare skulle jag vilja ha videoövningar som hjälper mig i träningen.
 7. Som både nybörjare och van användare så skulle jag vilja kunna dela min träning för att få mer motivation av nära vänner.
 8. Som en nybörjare så vill jag kunna ha en "weight-tracker" för att kunna följa min vikt.
+
+## Uppgifter att genomföra under sprint 1
+
+Under sprint ett skall vi genomföra punkt: 2, 3, 5
