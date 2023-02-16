@@ -13,4 +13,4 @@
 
 ## Uppgifter att genomföra under sprint 1
 
-Under sprint ett skall vi genomföra punkt: 2, 3, 5
+Under sprint 1 skall vi genomföra punkt: 2, 3, 5 och 7.
