@@ -14,3 +14,12 @@
 ## Uppgifter att genomföra under sprint 1
 
 Under sprint 1 skall vi genomföra punkt: 2, 3, 5 och 7.
+
+
+## Processförbättrings förslag
+
+Teamet skall börja bli bättre med daily scrum även på dagar där vi är på distans, vi skall även få och ge feedback vad vi gjort i slutet av dagen. Vi skall även fortsätta att pusha så mycket kod som möjligt upp på GitHub så att alla är up to date när ändringar sker.
+
+## Uppgifter att genomföra under sprint 2
+
+Under sprint 2 skall vi genomföra punkt: 1, 3, 4, 5, 8
